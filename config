@@ -1,0 +1,7 @@
+nds_mode:sweep
+nds_direction:touch
+nds_strips:12
+nds_delay_us:10000
+nds_colour_zones:1
+nds_debug_cfa_skip:0
+nds_log:0

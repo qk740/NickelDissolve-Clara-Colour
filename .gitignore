@@ -1,0 +1,13 @@
+# build outputs
+/KoboRoot.tgz
+/tmp/
+src/*.so
+src/*.o
+.DS_Store
+
+# test harness build output
+test.syms
+
+/artifacts/
+/zones-test*
+*.log
